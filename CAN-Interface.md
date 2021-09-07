@@ -1,0 +1,41 @@
+# Deutsch
+
+## Einleitung
+Nachfolgende Kurzdokumentation erhebt keinen Anspruch auf Vollständigkeit oder Richtigkeit. Sie verfolgt einzig und alleine das Ziel, dem Leser einen Überblick über die Implementierung, die Idee hinter der Architektur sowie an einem Beispiel die Anwendung zuvor genannter Punkte darzustellen. 
+
+Ganz nach dem Motto: "Besser eine schlechte Doku, als keine" hoffen wir dem Leser die Einarbeitung in die Software, genauer in diesem Abschnitt der CAN-Implementierung, zu erleichtern.
+
+Da die Software in ANSI C geschrieben ist existieren keine Klassen, allerdings wurde die Implementierung objektorientiert durchgeführt. Daher wird nachfolgend, wissentlich dass es inkorrekt ist, die Bezeichnung "Klasse" genutzt.
+
+## Auflistung der einzelnen "Klassen" und ihre Bedeutung
+
+![Grobes Klassendiagramm](https://trello.com/1/cards/60aa83b92450ba8b35a0a865/attachments/60af9b58b7c578338891f301/download/CAN_DriverInterface.jpg)
+
+### CAN
+Die Klasse CAN stellt die zentrale Sammelstelle für grundlegende CAN-Instanzen sowie der Kommunikationskonfiguration dar.
+
+### CANID
+Die Klasse CANID hat die Aufgabe die verwendeten IDs zu verwalten und im Fall einer Mehrfachbelegung die Zuweisung zu unterbinden. Des weiteren werden zusätzliche (lokale) Funktionalitäten, welche im Kontext der IDs stehen, bereitgestellt. Zu jetzigen Zeitpunkt (07/09/2021) besteht die Annahme, dass die Benutzung des Standard 11-Bit Formates ausreicht. Basierend hierauf wurde die weitere Implementierung auf diese beschränkt. Eine Adaption/Unterscheidung auf die erweiterte ID sollte möglich sein. 
+
+### CANSubscriber
+Die Klasse CANSubscriber verfolgt die Aufgabe einen Busteilnehmer darzustellen. Er wird über den Typ (Art der Nachricht für spätere Unterscheidung im Dispatch Prozess) sowie der ID definiert. Alle Subscriber werden verwaltet, im Weiteren Verlauf ermöglicht dies die Relevanz festzustellen und im affirmativen Fall eine Weiterverarbeitung in die Wege zu leiten. 
+
+### CANFilterCalculator
+Die Klasse CANFilterCalculator
+
+### CANDispatcher
+
+### DataConverter
+
+### DisplayDispatcher
+
+
+
+## Gedanklicher Ablauf einer Implementierung
+
+## Ablauf beim anliegen einer Nachricht auf dem Bus
+
+## Offene Punkte
+
+
+# English
