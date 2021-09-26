@@ -35,9 +35,11 @@ Die Klasse DisplayDispatcher hat die Aufgabe die Konvertierten Daten an das Disp
 
 
 ## Gedanklicher Ablauf einer Implementierung
+Zuerst wurde einen Klassen Diagramm erstellt um die Problematik bildlich darstellen zu können. Danach wurde mit der Implementierung Angefangen und sich immer wieder neue Strategien bezüglich der Umsetzung geschaffen. während der Implementierung wurde immer getestet um Bugs zu vermeiden. 
 
 ## Ablauf beim anliegen einer Nachricht auf dem Bus
-
+Sobald eine Nachricht empfangen würde, wird geschaut, ob die Nachricht relevant für das Driver Interface ist oder nicht. Diese Teil wird durch einen CAN Filter durchgeführt. jede Nachricht hat ein CAN_ID, diese beschreibt die Aufgabe der Nachricht. Nach der Filterung erfolgt eine Daten Konvertierung, welche die Sensor Daten in eine angepasste Daten für Der Driver Interface Konvertiert. Am ende Werden die Daten über den DisplayDispatcher an dem Display angezeigt.
+  
 ## Offene Punkte
 * Momentan ist die Frage offen, wie das Interface zu EmbeddedWizard erstellt werden kann. Es wurden bereits diverse Versuche angestellt. Leider bisher Erfolgslos. Bis zum DisplayDispatcher ist die Implementierung theoretisch vollständig. Es fehlen lediglich jene Funktionen welche im switch/case die Schnittstelle zur graphischen Oberfläche darstellen und die einzelnen Felder ansprechen. 
 * Die gesamte CAN-Implementierung wurde noch nicht getestet sondern bisher lediglich implementiert. 
