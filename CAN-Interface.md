@@ -42,7 +42,8 @@ Sobald eine Nachricht empfangen würde, wird geschaut, ob die Nachricht relevant
   
 ## Offene Punkte
 * Momentan ist die Frage offen, wie das Interface zu EmbeddedWizard erstellt werden kann. Es wurden bereits diverse Versuche angestellt. Leider bisher Erfolgslos. Bis zum DisplayDispatcher ist die Implementierung theoretisch vollständig. Es fehlen lediglich jene Funktionen welche im switch/case die Schnittstelle zur graphischen Oberfläche darstellen und die einzelnen Felder ansprechen. 
-* Die gesamte CAN-Implementierung wurde noch nicht getestet sondern bisher lediglich implementiert. 
+* Die gesamte CAN-Implementierung wurde noch nicht getestet sondern bisher lediglich implementiert.
+* Realisierung in FreeRTOS 
 
 
 # English
